@@ -1,0 +1,8 @@
+{
+  "name": "Royal Plumbing Services – Ambernath",
+  "description": "24/7 residential and commercial plumbing services in Ambernath, Maharashtra. Leak repair, bathroom & kitchen fitting, pipe replacement, and emergency plumbing.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
